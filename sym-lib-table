@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "AP7354-33W5-7")(type "KiCad")(uri "${KIPRJMOD}/symbols/AP7354-33W5-7.kicad_sym")(options "")(descr ""))
+  (lib (name "BQ51050B")(type "KiCad")(uri "${KIPRJMOD}/symbols/BQ51050B.kicad_sym")(options "")(descr ""))
+  (lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/symbols/Espressif.kicad_sym")(options "")(descr ""))
+  (lib (name "MAX98357AETE_T")(type "KiCad")(uri "${KIPRJMOD}/symbols/MAX98357AETE_T.kicad_sym")(options "")(descr ""))
+)

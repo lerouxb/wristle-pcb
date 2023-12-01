@@ -1,0 +1,11 @@
+\#auto_saved_files\#
+_autosave-*
+ifp-info-cache
+*.stl
+wristle.step
+*.lck
+output
+*-backups
+wristle.csv
+bom
+shapes3D
